@@ -28,3 +28,14 @@ idea {
 lombok {
     version = libs.versions.lombok.get()
 }
+
+sourceSets {
+    test {
+        compileClasspath += sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.compileClasspath
+    }
+}
+
+test {
+    useJUnitPlatform()
+}

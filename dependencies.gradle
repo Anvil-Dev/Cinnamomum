@@ -1,5 +1,17 @@
 dependencies {
-    compileOnly libs.jsr305
-    compileOnly libs.jeiApi
-    runtimeOnly libs.jei
+    implementation libs.anvillibCodec
+    jarJar libs.anvillibCodec
+
+    implementation libs.anvillibConfig
+    jarJar libs.anvillibConfig
+
+    implementation libs.anvillibUi
+    jarJar libs.anvillibUi
+
+    implementation libs.anvillibUtil
+    jarJar libs.anvillibUtil
+
+    testImplementation platform(libs.junitBom)
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
